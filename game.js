@@ -872,14 +872,15 @@
   }
 
   // ---------- 描画(2D オーバーレイ) ----------
-  function centerText(text, y, size, color = '#fff', weight = 'bold', x = W / 2) {
+  // 言語によって文が長くなるので、画面の幅に収まらないときは横に縮める(maxWidth)
+  function centerText(text, y, size, color = '#fff', weight = 'bold', x = W / 2, maxW = W - 32) {
     ctx.font = `${weight} ${size}px sans-serif`;
     ctx.textAlign = 'center';
     ctx.lineWidth = 5;
     ctx.strokeStyle = 'rgba(0,0,0,0.7)';
-    ctx.strokeText(text, x, y);
+    ctx.strokeText(text, x, y, maxW);
     ctx.fillStyle = color;
-    ctx.fillText(text, x, y);
+    ctx.fillText(text, x, y, maxW);
   }
 
   const BASE_NAME = { 1: 'base.1', 2: 'base.2', 3: 'base.3', 0: 'base.0' };
@@ -890,15 +891,19 @@
     ctx.textAlign = 'left';
     ctx.fillStyle = '#ffffff';
     ctx.font = 'bold 22px sans-serif';
-    ctx.fillText(t('hud.ch', { n: Math.min(state.challenge + 1, TOTAL), t: TOTAL }), 24, 40);
+    ctx.fillText(t('hud.ch', { n: Math.min(state.challenge + 1, TOTAL), t: TOTAL }), 24, 40, 276);
     ctx.font = 'bold 16px sans-serif';
     let hx = 24;
-    for (const [key, n, col] of [['hud.steals', state.steals, '#9fe8ff'], ['hud.home', state.home, '#ffe14d'], ['hud.streak', state.streak, '#b9f6ca']]) {
-      const label = t(key, { n });
+    const labels = [['hud.steals', state.steals, '#9fe8ff'], ['hud.home', state.home, '#ffe14d'], ['hud.streak', state.streak, '#b9f6ca']]
+      .map(([key, n, col]) => [t(key, { n }), col]);
+    // 3 つが枠(幅 276)に収まらない言語では、まとめて横に縮める
+    const widths = labels.map(([label]) => Math.max(62, ctx.measureText(label).width + 14));
+    const squeeze = Math.min(1, 290 / widths.reduce((a, b) => a + b, 0));
+    labels.forEach(([label, col], i) => {
       ctx.fillStyle = col;
-      ctx.fillText(label, hx, 64);
-      hx += Math.max(76, ctx.measureText(label).width + 14);
-    }
+      ctx.fillText(label, hx, 64, (widths[i] - 10) * squeeze);
+      hx += widths[i] * squeeze;
+    });
     // 投手・捕手の特徴
     const bt = state.battery;
     if (bt) {
@@ -919,7 +924,7 @@
     ctx.font = '10px sans-serif';
     ctx.fillStyle = '#ddd';
     ctx.textAlign = 'right';
-    ctx.fillText(t('hud.stamina') + ` ${Math.round(st * 100)}`, 300, 96);
+    ctx.fillText(t('hud.stamina') + ` ${Math.round(st * 100)}`, 300, 96, 140);
   }
 
   // 右上: ダイヤモンドの小図
@@ -950,7 +955,7 @@
     ctx.fillStyle = '#ffe14d';
     ctx.font = 'bold 13px sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText(t('hud.target', { b: t(BASE_NAME[state.to]) }), cx, cy + 62);
+    ctx.fillText(t('hud.target', { b: t(BASE_NAME[state.to]) }), cx, cy + 62, 118);
   }
 
   // 下中央: リード中はリードの大きさ、走っている間は塁までの距離とスライディングの目安
@@ -980,7 +985,7 @@
       ctx.beginPath(); ctx.moveTo(x, my - 2); ctx.lineTo(x - 7, my - 12); ctx.lineTo(x + 7, my - 12); ctx.closePath(); ctx.fill();
       ctx.fillRect(x - 1.5, my - 2, 3, mh + 4);
       ctx.font = 'bold 15px sans-serif';
-      ctx.fillText(t('meter.lead', { m: r.s.toFixed(1) }), 0, my - 16);
+      ctx.fillText(t('meter.lead', { m: r.s.toFixed(1) }), 0, my - 16, mw);
     } else {
       // 塁までの距離(右端が塁)。今の速さで「ここで滑れば届く」範囲を表示
       const RANGE = 12;
@@ -1004,12 +1009,12 @@
       ctx.beginPath(); ctx.arc(x, my + mh / 2, 7, 0, Math.PI * 2); ctx.fill();
       ctx.font = 'bold 15px sans-serif';
       ctx.fillStyle = '#fff';
-      ctx.fillText(d > 0.3 ? t('meter.remain', { m: Math.max(0, d).toFixed(1), b: t(BASE_NAME[state.to]) }) : t('meter.arrive'), 0, my - 16);
+      ctx.fillText(d > 0.3 ? t('meter.remain', { m: Math.max(0, d).toFixed(1), b: t(BASE_NAME[state.to]) }) : t('meter.arrive'), 0, my - 16, mw);
       ctx.font = 'bold 11px sans-serif';
       ctx.textAlign = 'left';
-      ctx.fillStyle = '#ffab40'; ctx.fillText(t('meter.head'), mx, my - 4);
+      ctx.fillStyle = '#ffab40'; ctx.fillText(t('meter.head'), mx, my - 4, mw / 2 - 6);
       ctx.textAlign = 'right';
-      ctx.fillStyle = '#69f0ae'; ctx.fillText(t('meter.feet'), mx + mw, my - 4);
+      ctx.fillStyle = '#69f0ae'; ctx.fillText(t('meter.feet'), mx + mw, my - 4, mw / 2 - 6);
     }
     ctx.restore();
   }
@@ -1069,9 +1074,9 @@
         ctx.textAlign = al;
         ctx.lineWidth = 6;
         ctx.strokeStyle = 'rgba(0,0,0,0.8)';
-        ctx.strokeText(t('btn.now'), nx, ny);
+        ctx.strokeText(t('btn.now'), nx, ny, 150);
         ctx.fillStyle = `rgb(${col})`;
-        ctx.fillText(t('btn.now'), nx, ny);
+        ctx.fillText(t('btn.now'), nx, ny, 150);
       }
       ctx.fillStyle = on || lit ? `rgba(${col},0.95)` : 'rgba(0,0,0,0.45)';
       ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.fill();
@@ -1110,9 +1115,9 @@
       ctx.font = `900 ${p.size}px sans-serif`;
       ctx.lineWidth = 7;
       ctx.strokeStyle = 'rgba(0,0,0,0.75)';
-      ctx.strokeText(p.text, 0, 0);
+      ctx.strokeText(p.text, 0, 0, (W - 40) / sc);
       ctx.fillStyle = p.color;
-      ctx.fillText(p.text, 0, 0);
+      ctx.fillText(p.text, 0, 0, (W - 40) / sc);
       ctx.restore();
       line++;
     }
@@ -1131,9 +1136,9 @@
     ctx.textAlign = 'center';
     ctx.lineWidth = 9;
     ctx.strokeStyle = 'rgba(0,0,0,0.8)';
-    ctx.strokeText(c.text, 0, 0);
+    ctx.strokeText(c.text, 0, 0, (W - 40) / sc);
     ctx.fillStyle = c.color;
-    ctx.fillText(c.text, 0, 0);
+    ctx.fillText(c.text, 0, 0, (W - 40) / sc);
     ctx.restore();
     // 投手の位置にも矢印
     const p = Scene3D.project(M.x, M.y, 2.6);
@@ -1169,16 +1174,19 @@
     const lines = [1, 2, 3, 4, 5, 6].map((i) => t(`help.${isTouch ? 'touch' : 'key'}.${i}`));
     // 下は HTML の「プレイボール」「もどる」ボタン(とアプリではバナー広告)
     const top = 62 * k + 26 * k, gap = Math.min(60, (H * 0.63 - top) / lines.length);
-    ctx.textAlign = 'left';
+    // アラビア語(右から左に書く言語)では、番号を右に置いて右揃えにする
+    const rtl = I18N.rtl;
+    ctx.textAlign = rtl ? 'right' : 'left';
     const x0 = Math.max(24, W / 2 - 560 * Math.min(k, 1.2));
+    const nx = rtl ? W - x0 : x0, tx = rtl ? W - x0 - 34 * k : x0 + 34 * k;
     lines.forEach((l, i) => {
       const y = top + gap * (i + 0.6);
       ctx.fillStyle = '#ffe14d';
       ctx.font = `900 ${20 * k}px sans-serif`;
-      ctx.fillText(String(i + 1), x0, y);
+      ctx.fillText(String(i + 1), nx, y);
       ctx.fillStyle = '#ffffff';
       ctx.font = `bold ${19 * k}px sans-serif`;
-      ctx.fillText(l, x0 + 34 * k, y, W - x0 * 2 - 34 * k);
+      ctx.fillText(l, tx, y, W - x0 * 2 - 34 * k);
     });
   }
 
@@ -1230,7 +1238,7 @@
       ctx.fillStyle = '#ffe14d';
       ctx.font = 'bold 13px sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(t('sound.tap'), x, y + 43);
+      ctx.fillText(t('sound.tap'), x, y + 43, 160);
     }
     ctx.fillStyle = 'rgba(0,0,0,0.5)';
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
@@ -1321,7 +1329,7 @@
     for (let i = 0; i < 120; i++) { g.fillStyle = `rgba(255,255,255,${Math.random() * 0.5})`; g.fillRect(Math.random() * 1200, Math.random() * 300, 2, 2); }
     g.textAlign = 'center'; g.textBaseline = 'middle';
     const font = (w, sz) => `${w} ${sz}px "Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif`;
-    g.fillStyle = '#9fd8ff'; g.font = font(800, 40); g.fillText(t('card.head'), 600, 70);
+    g.fillStyle = '#9fd8ff'; g.font = font(800, 40); g.fillText(t('card.head'), 600, 70, 1100);
     const gold = g.createLinearGradient(0, 120, 0, 280);
     gold.addColorStop(0, '#fff6c4'); gold.addColorStop(0.5, '#ffd000'); gold.addColorStop(1, '#ff8a00');
     g.fillStyle = gold; g.font = font(900, 150); g.fillText(t('card.steals', { n: state.steals }), 600, 205, 1100);
@@ -1337,7 +1345,7 @@
     });
     g.fillStyle = '#ffffff'; g.font = font(800, 32);
     g.fillText(t('card.line2', { k: state.bestStreak, t: TOTAL }), 600, 548, 1100);
-    g.fillStyle = '#fff8e8'; g.font = font(700, 26); g.fillText(t('card.tags'), 600, 600);
+    g.fillStyle = '#fff8e8'; g.font = font(700, 26); g.fillText(t('card.tags'), 600, 600, 1100);
     return new Promise((res) => c.toBlob(res, 'image/png'));
   }
   async function shareResult() {
@@ -1491,7 +1499,7 @@
   });
 
   const langEl = $id('langSel');
-  document.querySelectorAll('[data-lang]').forEach((el) => el.addEventListener('click', () => I18N.setLang(el.dataset.lang)));
+  $id('langPick').addEventListener('change', (e) => I18N.setLang(e.target.value));
   for (const ev of ['pointerdown', 'pointerup']) langEl.addEventListener(ev, (e) => e.stopPropagation());
   I18N.onChange(() => { if (!shareEl.hidden) prepareShare(); });
   I18N.apply();
@@ -1596,6 +1604,7 @@
       setupField(); placeRunner(); setPhase('ready');
     },
     tip, headPlan, feetPlan, slideReady, makeShareImage, shareText,
+    startPickoff, gameOver,
   });
   // web-only:end
 })();

@@ -325,22 +325,31 @@ html, body {
   display: none;
 }
 
-#langSel .langBtn {
-  font: inherit;
-  font-size: 15px;
-  padding: 7px 16px;
+#langSel label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px 2px 10px;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.5);
   background: rgba(0, 0, 0, 0.45);
   color: #fff;
+  font-size: 15px;
+}
+
+#langSel select {
+  font: inherit;
+  font-size: 15px;
+  padding: 6px 4px;
+  border: none;
+  background: transparent;
+  color: #fff;
   cursor: pointer;
 }
 
-#langSel .langBtn.on {
-  background: rgba(255, 225, 77, 0.9);
-  border-color: #ffe14d;
+#langSel option {
   color: #222;
-  font-weight: bold;
+  background: #fff;
 }
 
 #share .sbtn.retry,

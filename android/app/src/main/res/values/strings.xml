@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">盗塁王</string>
-    <string name="title_activity_main">盗塁王</string>
+    <!-- 対応していない言語の端末では英語名(日本語名は values-ja) -->
+    <string name="app_name">Steal King</string>
+    <string name="title_activity_main">Steal King</string>
     <string name="package_name">jp.techgym.toruio</string>
     <string name="custom_url_scheme">jp.techgym.toruio</string>
     <!-- AdMob のアプリ ID(AdMob の「目指せ盗塁王」) -->

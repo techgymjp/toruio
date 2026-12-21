@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語に合わせたアプリ名(Google Play の登録名に合わせる) -->
+    <string name="app_name">ملك سرقة القواعد</string>
+    <string name="title_activity_main">ملك سرقة القواعد</string>
+</resources>

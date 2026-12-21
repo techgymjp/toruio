@@ -1,0 +1,201 @@
+{
+  "package": "jp.techgym.toruio",
+  "note": "Google Play store listing drafts. title = registered Google Play title (unchanged). screenshotCaptions match docs/store/play/<locale>/screenshots/1-6.",
+  "listings": {
+    "ja-JP": {
+      "title": "目指せ盗塁王：代走で300盗塁に挑む3D野球ゲーム",
+      "shortDescription": "代走のあなたが一塁から二盗・三盗・ホームスチールを狙う！リードと牽制の駆け引き、決死のヘッドスライディング。3D盗塁ゲーム",
+      "fullDescription": "9回、一点を争う場面。代走として一塁に立ったあなたの仕事はただひとつ――盗むこと。\n二盗、三盗、そしてホームスチールまで。100回のチャレンジで、何個の盗塁を決められるか？\n\n■ リードと牽制の駆け引き\n・リードボタンを押している間カニ歩きでリード、離すと帰塁\n・リードが大きいほどスタートは有利。でも牽制球が来やすくなる\n・「牽制!」が出たら指を離して帰塁。間に合わなければ頭から飛び込め\n・投げるふりの偽投から、すぐに投球してくる投手も\n\n■ スタートは自動、あとは足と勇気\n・投手が投げた瞬間に自動でスタート。ダッシュボタンで全力疾走\n・塁の手前でスライディング。押しどきはボタンが光って「今!」と教えてくれる\n・ヘッドスライディングは一番速いが、早すぎれば届かず、遅すぎればオーバースライド\n・足からのスライディングは少し遅いが確実。滑らずに走り切ればスタミナを温存できる\n・きわどい判定はスローモーション。塁審の「セーフ!」「アウト!」に息をのむ\n\n■ スタミナの配分が勝負を決める\n・リードやスライディングのたびにスタミナが減り、足が遅くなる\n・二盗・三盗で飛ばしすぎると、ホームスチールのころには足が残っていない\n・相手の投手はクイックの速さ・牽制の多さ、捕手は肩の強さがチャレンジごとに変わる\n\n■ ナイターの球場と大歓声\n・ランナーの背中越しに次の塁を見る3D視点。満員のスタンドと照明塔\n・トランペットと太鼓の応援、走り出すと「おおっ」とどよめく\n・盗塁を決めるたびに花火と大歓声。ホームスチールなら特大の花火\n\n■ その他\n・「草野球の代走」から「伝説の走り屋」までの称号\n・二盗・三盗・ホームスチールそれぞれの成功率を結果画面に表示\n・結果を友だちにシェア\n・オフラインでも遊べる（広告とシェアには通信が必要）\n・日本語・英語など15言語に対応\n\nさあ、プレイボール。目指せ、盗塁王！",
+      "screenshotCaptions": [
+        "頭から本塁へ、ホームスチール！",
+        "ヘッドスライディングで二盗を決める",
+        "長押しでリード、離すと帰塁",
+        "投手の牽制をかわして盗塁",
+        "二盗・三盗・本盗の成功率を記録",
+        "3D野球ゲームで最大300盗塁に挑戦"
+      ]
+    },
+    "en-US": {
+      "title": "Steal King: Base Stealing Game",
+      "shortDescription": "Pinch run from first and steal second, third — and home! A 3D base stealing game",
+      "fullDescription": "Bottom of the ninth, one run in it. You're sent in to pinch run at first base, and you have one job: steal.\nSecond, third, and even home. 100 tries — how many bases can you steal?\n\n■ THE LEAD-AND-PICKOFF DUEL\n• Hold LEAD to shuffle off the bag, let go to get back\n• A bigger lead means a better jump — and more pickoff throws\n• When you see \"PICKOFF!\", get back. Too far off? Dive back head-first\n• Watch out for fake throws followed by a quick pitch\n\n■ YOU GO ON THE PITCH — THE REST IS SPEED AND GUTS\n• You take off automatically on the pitch. Hold DASH to sprint\n• Slide before the bag — the button flashes \"NOW!\" when the timing is right\n• Head-first is the fastest, but go too early and you come up short, too late and you overslide\n• Feet-first is a bit slower but safe. Don't slide at all and you save your stamina\n• Bang-bang plays go to slow motion. Hold your breath for the umpire's call\n\n■ MANAGE YOUR STAMINA\n• Every lead and every slide costs stamina and slows you down\n• Burn it all on second and third, and you'll have nothing left for home\n• Each try brings a new battery: how quick the pitcher is to the plate, how often he throws over, and how strong the catcher's arm is\n\n■ NIGHT GAME ATMOSPHERE\n• 3D view from behind the runner, looking at the next base, with packed stands and light towers\n• Trumpet-and-drum cheering, and the crowd roars when you take off\n• Fireworks and cheers for every steal — and a huge show when you steal home\n\n■ FEATURES\n• Ranks from Sandlot Runner to Legend of the Base Paths\n• Success rates for second, third and home on the results screen\n• Share your results with friends\n• Plays offline (ads and sharing need a connection)\n• Available in 15 languages, including English and Japanese\n\nPlay ball! Can you become the Steal King?",
+      "screenshotCaptions": [
+        "Head-first into home!",
+        "Slide head-first into second base",
+        "Hold to lead off, release to get back",
+        "Beat the pickoff and steal the base",
+        "See your steal success rate per base",
+        "A 3D baseball game: up to 300 steals"
+      ]
+    },
+    "es-419": {
+      "title": "Steal King: Robo de bases",
+      "shortDescription": "Juego de béisbol 3D: roba segunda, tercera y home como corredor emergente",
+      "fullDescription": "Novena entrada, juego cerrado por una carrera. Entras como corredor emergente en primera y tu misión es una sola: robar bases.\nSegunda, tercera y hasta el home. Tienes 100 intentos: ¿cuántas bases te puedes robar?\n\n■ VENTAJA CONTRA TIRO A LA BASE\n• Mantén VENTAJA para despegarte de la almohadilla y suelta para volver\n• Más ventaja te da mejor arranque, pero el lanzador tira más a la base\n• Cuando veas el aviso, vuelve rápido. Si estás muy lejos, regresa de cabeza\n• Cuidado con los amagos seguidos de un lanzamiento rápido\n\n■ SALES CON EL LANZAMIENTO: EL RESTO ES VELOCIDAD Y CORAJE\n• Arrancas solo cuando el lanzador suelta la bola. Mantén CORRER para acelerar\n• Bárrete antes de la base: el botón te avisa con \"¡AHORA!\" en el momento justo\n• De cabeza es lo más rápido, pero si te adelantas no llegas y si te atrasas te pasas\n• La barrida con los pies es un poco más lenta pero segura. Sin barrerte ahorras energía\n• Las jugadas cerradas van en cámara lenta: aguanta la respiración hasta que cante el umpire\n\n■ ADMINISTRA TU ENERGÍA\n• Cada ventaja y cada barrida gastan energía y te vuelven más lento\n• Si lo das todo en segunda y tercera, no te quedarán piernas para el robo de home\n• En cada intento cambia la batería: qué tan rápido lanza el pitcher, cuánto tira a la base y el brazo del cátcher\n\n■ AMBIENTE DE JUEGO NOCTURNO\n• Vista 3D detrás del corredor mirando la siguiente base, con gradas llenas y torres de luz\n• Porra con trompetas y tambores, y el estadio ruge cuando sales al robo\n• Fuegos artificiales en cada base robada, y un gran espectáculo al robarte el home\n\n■ CARACTERÍSTICAS\n• Rangos desde Corredor llanero hasta Leyenda de las bases\n• Porcentaje de éxito en segunda, tercera y home en la pantalla de resultados\n• Comparte tus resultados con tus amigos\n• Se juega sin conexión (los anuncios y compartir requieren internet)\n• Disponible en 15 idiomas, incluido el español\n\n¡Playball! ¿Llegarás a ser el Steal King?",
+      "screenshotCaptions": [
+        "¡Róbate el home de cabeza!",
+        "Barrida de cabeza para robar segunda",
+        "Toma ventaja en primera y vuelve a tiempo",
+        "Atento al tiro del lanzador a la base",
+        "Tu % de robo de bases en cada base",
+        "100 intentos, hasta 300 bases robadas"
+      ]
+    },
+    "pt-BR": {
+      "title": "Steal King: Roubo de Bases",
+      "shortDescription": "Jogo de beisebol 3D: roube a 2ª, a 3ª e até o home como corredor reserva",
+      "fullDescription": "Nono inning, jogo decidido por uma corrida. Você entra como corredor reserva na primeira base e só tem uma missão: roubar.\nSegunda, terceira e até o home. São 100 tentativas: quantas bases você consegue roubar?\n\n■ O DUELO ENTRE AFASTAR E O TIRO NA BASE\n• Segure AFASTAR para sair da base e solte para voltar\n• Quanto mais longe, melhor a largada, mas o arremessador tira mais na base\n• Quando vier o aviso, volte. Longe demais? Mergulhe de cabeça de volta\n• Cuidado com fintas seguidas de um arremesso rápido\n\n■ VOCÊ PARTE NO ARREMESSO: O RESTO É VELOCIDADE E CORAGEM\n• A largada é automática no arremesso. Segure CORRER para acelerar\n• Deslize antes da base: o botão pisca \"AGORA!\" na hora certa\n• De cabeça é o mais rápido, mas cedo demais você não chega e tarde demais passa da base\n• Deslizar com os pés é um pouco mais lento, mas seguro. Sem deslizar, você poupa energia\n• Lances apertados ficam em câmera lenta. Segure o fôlego até a marcação do árbitro\n\n■ ADMINISTRE SUA ENERGIA\n• Cada saída e cada deslize gastam energia e deixam você mais lento\n• Gaste tudo na 2ª e na 3ª e não vai sobrar perna para roubar o home\n• A cada tentativa muda a bateria: a velocidade do arremessador, quanto ele tira na base e o braço do receptor\n\n■ CLIMA DE JOGO NOTURNO\n• Visão 3D atrás do corredor, olhando para a próxima base, com arquibancada lotada e refletores\n• Torcida com trompetes e tambores, e a galera vibra quando você sai correndo\n• Fogos a cada base roubada, e um grande show quando você rouba o home\n\n■ RECURSOS\n• Títulos de Corredor de várzea até Lenda das bases\n• Taxa de sucesso na 2ª, na 3ª e no home na tela de resultados\n• Compartilhe seus resultados com os amigos\n• Funciona offline (anúncios e compartilhamento precisam de conexão)\n• Disponível em 15 idiomas, incluindo português\n\nPlay ball! Você vai ser o Steal King?",
+      "screenshotCaptions": [
+        "Roube o home de cabeça!",
+        "Deslize de cabeça e roube a 2ª base",
+        "Afaste-se da 1ª e volte na hora certa",
+        "Fique de olho no tiro do arremessador",
+        "Veja sua taxa de roubo de base",
+        "100 tentativas, até 300 bases roubadas"
+      ]
+    },
+    "de-DE": {
+      "title": "Steal King: Bases stehlen",
+      "shortDescription": "Baseball Spiel in 3D: Als Pinch Runner die Zweite, Dritte und Home stehlen!",
+      "fullDescription": "Neuntes Inning, ein Run Unterschied. Du kommst als Pinch Runner auf die erste Base und hast nur eine Aufgabe: stehlen.\nZweite Base, dritte Base und sogar Home Plate. 100 Versuche – wie viele Bases schaffst du?\n\n■ DAS DUELL UM LEAD UND PICKOFF\n• LEAD halten, um dich von der Base zu lösen – loslassen, um zurückzugehen\n• Mehr Lead bringt einen besseren Start, aber auch mehr Pickoff-Würfe\n• Bei „PICKOFF!“ sofort zurück. Zu weit weg? Mit dem Kopf voran zurückhechten\n• Vorsicht vor Finten mit anschließendem Quick Pitch\n\n■ LOS GEHT'S MIT DEM PITCH – DER REST IST TEMPO UND MUT\n• Beim Pitch läufst du automatisch los. SPRINT halten für vollen Speed\n• Vor der Base sliden – der Knopf zeigt „JETZT!“, wenn das Timing passt\n• Kopf voran ist am schnellsten: zu früh kommst du nicht an, zu spät rutschst du drüber\n• Füße voran ist etwas langsamer, aber sicher. Ohne Slide sparst du Ausdauer\n• Knappe Entscheidungen laufen in Zeitlupe – warte gespannt auf den Call des Umpires\n\n■ TEILE DEINE AUSDAUER EIN\n• Jeder Lead und jeder Slide kostet Ausdauer und macht dich langsamer\n• Wer an der Zweiten und Dritten alles gibt, hat für Home nichts mehr übrig\n• Jeder Versuch bringt eine neue Batterie: wie schnell der Pitcher wirft, wie oft er zur Base wirft und wie stark der Arm des Catchers ist\n\n■ FLUTLICHT-ATMOSPHÄRE\n• 3D-Ansicht hinter dem Läufer mit Blick auf die nächste Base, volle Ränge und Flutlichtmasten\n• Trompeten und Trommeln auf den Rängen – und Jubel, sobald du losläufst\n• Feuerwerk bei jedem Stolen Base und eine große Show beim Steal von Home\n\n■ FEATURES\n• Ränge vom Hobbyläufer bis zur Legende der Laufwege\n• Erfolgsquoten für Zweite, Dritte und Home auf dem Ergebnisbildschirm\n• Ergebnisse mit Freunden teilen\n• Offline spielbar (Werbung und Teilen brauchen eine Verbindung)\n• In 15 Sprachen verfügbar, darunter Deutsch\n\nPlay Ball! Wirst du der Steal King?",
+      "screenshotCaptions": [
+        "Home stehlen – Kopf voran!",
+        "Kopfvoran-Slide in die zweite Base",
+        "Lead halten, loslassen und zurück zur Base",
+        "Achtung, Pickoff-Wurf vom Pitcher!",
+        "Deine Erfolgsquote an jeder Base",
+        "Baseball Spiel: 100 Läufe, bis 300 Steals"
+      ]
+    },
+    "fr-FR": {
+      "title": "Steal King : buts volés",
+      "shortDescription": "Jeu de baseball 3D : volez le 2e but, le 3e et le marbre en coureur suppléant",
+      "fullDescription": "Neuvième manche, une seule course d'écart. Vous entrez comme coureur suppléant au premier but, avec une seule mission : voler.\nLe deuxième, le troisième et même le marbre. 100 essais : combien de buts volés allez-vous réussir ?\n\n■ LE DUEL AVANCE CONTRE TENTATIVE DE RETRAIT\n• Maintenez AVANCE pour vous éloigner du but, lâchez pour revenir\n• Plus l'avance est grande, meilleur est le départ, mais le lanceur tente plus de retraits\n• À l'alerte, revenez. Trop loin ? Plongez la tête la première\n• Attention aux feintes suivies d'un lancer rapide\n\n■ DÉPART AU LANCER : LE RESTE, C'EST VITESSE ET AUDACE\n• Vous partez automatiquement au lancer. Maintenez SPRINT pour accélérer\n• Glissez avant le but : le bouton affiche « VAS-Y ! » au bon moment\n• La tête la première est la plus rapide, mais trop tôt vous restez court, trop tard vous dépassez le but\n• La glissade pieds devant est un peu plus lente mais sûre. Sans glisser, vous gardez votre énergie\n• Les jeux serrés passent au ralenti : retenez votre souffle jusqu'à la décision de l'arbitre\n\n■ GÉREZ VOTRE ÉNERGIE\n• Chaque avance et chaque glissade coûtent de l'énergie et vous ralentissent\n• Tout donner sur le 2e et le 3e but, c'est arriver sans jambes pour le vol du marbre\n• À chaque essai, la batterie change : rapidité du lanceur, fréquence des retraits et bras du receveur\n\n■ AMBIANCE DE MATCH EN NOCTURNE\n• Vue 3D derrière le coureur, face au but suivant, avec tribunes pleines et pylônes d'éclairage\n• Trompettes et tambours dans les gradins, et la foule gronde à votre départ\n• Feux d'artifice à chaque but volé, et un grand spectacle pour un vol du marbre\n\n■ CARACTÉRISTIQUES\n• Rangs de Coureur amateur à Légende des sentiers\n• Taux de réussite au 2e but, au 3e et au marbre sur l'écran des résultats\n• Partagez vos résultats avec vos amis\n• Jouable hors ligne (pubs et partage nécessitent une connexion)\n• Disponible en 15 langues, dont le français\n\nAu jeu ! Deviendrez-vous le Steal King ?",
+      "screenshotCaptions": [
+        "Volez le marbre en plongeon",
+        "Glissade tête première au 2e but",
+        "Prenez de l'avance et revenez à temps",
+        "Gare à la tentative de retrait du lanceur",
+        "Vos buts volés et taux de réussite",
+        "100 essais, jusqu'à 300 buts volés"
+      ]
+    },
+    "it-IT": {
+      "title": "Steal King: basi rubate",
+      "shortDescription": "Gioco di baseball 3D: ruba seconda, terza e casa base come corridore sostituto",
+      "fullDescription": "Nono inning, partita decisa da un punto. Entri come corridore sostituto in prima base e hai un solo compito: rubare.\nSeconda, terza e perfino casa base. Hai 100 prove: quante basi rubate riuscirai a fare?\n\n■ IL DUELLO TRA VANTAGGIO E TIRO IN BASE\n• Tieni premuto VANTAGGIO per staccarti dal cuscino, rilascia per rientrare\n• Più vantaggio significa una partenza migliore, ma anche più tiri del lanciatore in base\n• Quando arriva l'avviso, rientra. Troppo lontano? Tuffati di testa\n• Attenzione alle finte seguite da un lancio veloce\n\n■ PARTI SUL LANCIO: IL RESTO È VELOCITÀ E CORAGGIO\n• Parti in automatico sul lancio. Tieni premuto SCATTO per correre a tutta\n• Scivola prima della base: il tasto mostra \"ORA!\" al momento giusto\n• Di testa è la scivolata più veloce, ma se anticipi resti corto e se ritardi vai lungo\n• Con i piedi avanti sei un po' più lento ma sicuro. Senza scivolare risparmi energia\n• Le azioni al limite vanno al rallentatore: trattieni il fiato fino alla chiamata dell'arbitro\n\n■ GESTISCI L'ENERGIA\n• Ogni vantaggio e ogni scivolata consumano energia e ti rallentano\n• Se dai tutto su seconda e terza, non avrai più gambe per rubare casa base\n• A ogni prova cambia la batteria: velocità del lanciatore, frequenza dei tiri in base e braccio del ricevitore\n\n■ ATMOSFERA DA PARTITA IN NOTTURNA\n• Visuale 3D alle spalle del corridore verso la base successiva, con tribune piene e torri faro\n• Tifo con trombe e tamburi, e il pubblico esplode quando parti\n• Fuochi d'artificio a ogni base rubata, e un grande spettacolo quando rubi casa base\n\n■ CARATTERISTICHE\n• Titoli da Amatore a Leggenda delle basi\n• Percentuali di successo su seconda, terza e casa base nella schermata dei risultati\n• Condividi i risultati con gli amici\n• Si gioca offline (annunci e condivisione richiedono una connessione)\n• Disponibile in 15 lingue, tra cui l'italiano\n\nPlay ball! Diventerai lo Steal King?",
+      "screenshotCaptions": [
+        "Ruba casa base di testa!",
+        "Scivolata di testa in seconda base",
+        "Staccati dalla prima e rientra in tempo",
+        "Occhio al tiro in base del lanciatore",
+        "Le tue percentuali di basi rubate",
+        "100 prove, fino a 300 basi rubate"
+      ]
+    },
+    "ko-KR": {
+      "title": "도루왕: 3D 도루 야구 게임",
+      "shortDescription": "대주자로 1루에서 2루, 3루, 홈스틸까지! 리드와 견제의 심리전을 즐기는 3D 야구 게임",
+      "fullDescription": "9회, 한 점 차 승부. 대주자로 1루에 선 당신의 임무는 단 하나, 도루입니다.\n2루, 3루, 그리고 홈스틸까지. 100번의 도전에서 몇 개의 베이스를 훔칠 수 있을까요?\n\n■ 리드와 견제의 심리전\n• 리드 버튼을 누르고 있으면 리드, 떼면 귀루\n• 리드가 클수록 스타트는 유리하지만 견제구도 잦아진다\n• \"견제!\"가 뜨면 손을 떼고 귀루. 늦었다면 헤드퍼스트로 귀루\n• 위장 견제 후 곧바로 투구하는 투수도 있다\n\n■ 스타트는 자동, 나머지는 스피드와 배짱\n• 투수가 공을 던지는 순간 자동 스타트. 대시 버튼으로 전력 질주\n• 베이스 앞에서 슬라이딩. 타이밍이 맞으면 버튼이 빛나며 \"지금!\"을 알려 준다\n• 헤드퍼스트 슬라이딩은 가장 빠르지만 너무 이르면 닿지 않고, 너무 늦으면 오버슬라이딩\n• 발부터 들어가는 슬라이딩은 조금 느리지만 안정적. 슬라이딩 없이 달리면 스태미나 절약\n• 아슬아슬한 판정은 슬로모션으로. 심판의 콜에 숨을 죽이자\n\n■ 스태미나 배분이 승부를 가른다\n• 리드와 슬라이딩마다 스태미나가 줄고 발이 느려진다\n• 2루, 3루에서 다 써 버리면 홈스틸 때는 힘이 남지 않는다\n• 도전마다 투수의 퀵모션과 견제 빈도, 포수의 어깨가 달라진다\n\n■ 나이트 게임의 열기\n• 주자의 등 뒤에서 다음 베이스를 바라보는 3D 시점. 꽉 찬 관중석과 조명탑\n• 트럼펫과 북 응원, 스타트를 끊으면 터지는 함성\n• 도루에 성공할 때마다 불꽃놀이와 환호. 홈스틸이면 특대 불꽃놀이\n\n■ 그 밖의 특징\n• \"동네야구 대주자\"부터 \"전설의 주자\"까지 칭호\n• 결과 화면에 2루·3루·홈스틸 성공률 표시\n• 결과를 친구와 공유\n• 오프라인 플레이 가능 (광고와 공유는 인터넷 연결 필요)\n• 한국어를 포함한 15개 언어 지원\n\n자, 플레이볼! 도루왕에 도전하세요.",
+      "screenshotCaptions": [
+        "헤드퍼스트로 홈스틸!",
+        "2루로 헤드퍼스트 슬라이딩",
+        "누르면 리드, 떼면 귀루",
+        "투수의 견제구를 조심하라",
+        "베이스별 도루 성공률 확인",
+        "100번 도전, 최대 300도루"
+      ]
+    },
+    "zh-TW": {
+      "title": "盜壘王：3D代跑盜壘棒球遊戲",
+      "shortDescription": "代跑上場，從一壘盜二壘、盜三壘，再挑戰盜本壘！離壘與牽制鬥智的3D棒球遊戲",
+      "fullDescription": "九局下半，一分差的關鍵時刻。你以代跑身分站上一壘，任務只有一個——盜壘。\n二壘、三壘，甚至本壘。100次挑戰，你能盜幾個壘？\n\n■ 離壘與牽制的心理戰\n• 按住離壘鈕慢慢離壘，放開就回壘\n• 離壘越遠，起跑越有利，但也更容易被牽制\n• 看到「牽制！」就放開手指回壘。來不及就撲回壘包\n• 小心假投之後立刻投球的投手\n\n■ 自動起跑，接下來靠腳程與膽量\n• 投手出手瞬間自動起跑。按住衝刺鈕全力奔跑\n• 在壘包前滑壘。時機對了按鈕會發光，顯示「現在！」\n• 頭部滑壘最快，但太早搆不到壘包，太晚會滑過頭\n• 腳先滑壘稍慢但穩定。不滑壘直接跑到可以節省體力\n• 判定驚險時會進入慢動作，屏息等待裁判判決\n\n■ 體力分配決定勝負\n• 每次離壘與滑壘都會消耗體力，腳步跟著變慢\n• 盜二壘、三壘時用光體力，盜本壘時就跑不動了\n• 每次挑戰的投手快投速度、牽制頻率與捕手臂力都不同\n\n■ 夜間比賽的熱烈氣氛\n• 從跑者背後望向下一個壘包的3D視角，滿場觀眾與照明燈塔\n• 小號與鼓聲應援，起跑瞬間觀眾一陣驚呼\n• 每次盜壘成功都有煙火與歡呼，盜本壘還有超大煙火\n\n■ 其他特色\n• 從「社區棒球代跑」到「傳奇飛毛腿」的稱號\n• 結果畫面顯示盜二壘、盜三壘、盜本壘的成功率\n• 和朋友分享成績\n• 離線也能玩（廣告與分享需要網路連線）\n• 支援繁體中文等15種語言\n\n比賽開始！挑戰成為盜壘王吧！",
+      "screenshotCaptions": [
+        "頭部滑壘盜本壘！",
+        "撲向二壘的頭部滑壘",
+        "按住離壘，放開回壘",
+        "小心投手牽制",
+        "各壘盜壘成功率一目了然",
+        "100次挑戰，最多300次盜壘"
+      ]
+    },
+    "id": {
+      "title": "Steal King: Game Curi Base",
+      "shortDescription": "Game baseball 3D: jadi pelari pengganti dan curi base 2, base 3, hingga home!",
+      "fullDescription": "Inning kesembilan, selisih satu run. Kamu masuk sebagai pelari pengganti di base pertama dengan satu tugas: mencuri base.\nBase kedua, base ketiga, bahkan home. Ada 100 kesempatan — berapa base yang bisa kamu curi?\n\n■ DUEL LEAD VS PICKOFF\n• Tahan tombol LEAD untuk menjauh dari base, lepas untuk kembali\n• Lead yang besar memberi start lebih baik, tapi pitcher lebih sering melempar ke base\n• Saat muncul \"PICKOFF!\", segera kembali. Terlalu jauh? Menyelam kembali dengan kepala duluan\n• Waspadai lemparan palsu yang diikuti quick pitch\n\n■ LARI SAAT LEMPARAN — SISANYA SOAL KECEPATAN DAN NYALI\n• Kamu otomatis lari saat pitcher melempar. Tahan LARI untuk sprint\n• Lakukan slide sebelum base — tombol menyala \"AYO!\" saat timing pas\n• Kepala duluan paling cepat: terlalu cepat tidak sampai, terlalu lambat malah kebablasan\n• Kaki duluan sedikit lebih lambat tapi aman. Tanpa slide, stamina lebih hemat\n• Momen tipis diputar dalam gerak lambat — tunggu keputusan wasit dengan tegang\n\n■ ATUR STAMINAMU\n• Setiap lead dan slide menguras stamina dan membuatmu lebih lambat\n• Habiskan semuanya di base 2 dan 3, dan tak ada tenaga tersisa untuk home\n• Tiap percobaan menghadirkan baterai baru: kecepatan lemparan pitcher, seberapa sering ia melempar ke base, dan kekuatan lengan catcher\n\n■ SUASANA PERTANDINGAN MALAM\n• Tampilan 3D dari belakang pelari menghadap base berikutnya, tribun penuh, dan menara lampu\n• Sorakan dengan terompet dan drum, penonton bergemuruh saat kamu mulai berlari\n• Kembang api untuk setiap curian base, dan pertunjukan besar saat mencuri home\n\n■ FITUR\n• Gelar dari Pelari Kampung hingga Legenda Base\n• Persentase sukses di base 2, base 3, dan home di layar hasil\n• Bagikan hasilmu ke teman\n• Bisa dimainkan offline (iklan dan berbagi butuh koneksi)\n• Tersedia dalam 15 bahasa, termasuk bahasa Indonesia\n\nPlay ball! Bisakah kamu jadi Steal King?",
+      "screenshotCaptions": [
+        "Curi home, kepala duluan!",
+        "Slide kepala duluan ke base kedua",
+        "Tahan untuk lead, lepas untuk kembali",
+        "Awas lemparan pickoff dari pitcher",
+        "Persentase sukses curi tiap base",
+        "Game baseball: 100 kali, hingga 300 curian"
+      ]
+    },
+    "ru-RU": {
+      "title": "Король краж баз",
+      "shortDescription": "Бейсбол игра в 3D: кради вторую, третью базу и дом раннером на замену!",
+      "fullDescription": "Девятый иннинг, разница в одно очко. Тебя выпускают раннером на замену на первую базу, и задача у тебя одна — красть базы.\nВторая, третья и даже дом. 100 попыток — сколько баз ты сможешь украсть?\n\n■ ДУЭЛЬ: ЛИД ПРОТИВ ПИКОФФА\n• Держи кнопку ЛИД, чтобы отойти от базы, отпусти — чтобы вернуться\n• Чем больше лид, тем лучше старт, но тем чаще питчер бросает на базу\n• Видишь «ПИКОФФ!» — возвращайся. Отошёл слишком далеко? Ныряй назад головой вперёд\n• Берегись финтов, за которыми следует быстрая подача\n\n■ СТАРТ НА ПОДАЧЕ — ДАЛЬШЕ РЕШАЮТ СКОРОСТЬ И СМЕЛОСТЬ\n• При подаче бег начинается сам. Держи РЫВОК, чтобы ускориться\n• Делай подкат перед базой — кнопка загорается «ЖМИ!» в нужный момент\n• Головой вперёд быстрее всего: рано — не дотянешься, поздно — проскочишь базу\n• Ногами вперёд чуть медленнее, но надёжно. Без подката сбережёшь силы\n• Спорные моменты показываются в замедленной съёмке — ждёшь решения судьи, затаив дыхание\n\n■ РАСПРЕДЕЛЯЙ СИЛЫ\n• Каждый лид и каждый подкат тратят силы и замедляют тебя\n• Выложишься на второй и третьей — на кражу дома сил не останется\n• В каждой попытке новая батарея: скорость подачи питчера, частота бросков на базу и сила руки кэтчера\n\n■ АТМОСФЕРА ВЕЧЕРНЕГО МАТЧА\n• 3D-вид из-за спины раннера на следующую базу, полные трибуны и прожекторы\n• Трубы и барабаны болельщиков, рёв стадиона на каждом старте\n• Салют за каждую украденную базу и большое шоу за кражу дома\n\n■ ОСОБЕННОСТИ\n• Ранги от «Дворового раннера» до «Легенды баз»\n• Процент успеха на второй, третьей и в доме на экране результатов\n• Делись результатами с друзьями\n• Игра без интернета (реклама и функция «Поделиться» требуют подключения)\n• Доступна на 15 языках, включая русский\n\nПлей бол! Станешь королём краж баз?",
+      "screenshotCaptions": [
+        "Кража дома головой вперёд!",
+        "Подкат головой во вторую базу",
+        "Лид: держи — отходишь, отпусти — назад",
+        "Берегись пикоффа от питчера",
+        "Процент краж на каждой базе",
+        "Бейсбол: 100 попыток, до 300 краж баз"
+      ]
+    },
+    "vi": {
+      "title": "Vua Cướp Gôn: Game bóng chày",
+      "shortDescription": "Vào sân chạy thay, cướp gôn 2, gôn 3 và cả gôn nhà! Game bóng chày 3D",
+      "fullDescription": "Hiệp 9, cách biệt một điểm. Bạn được tung vào sân để chạy thay ở gôn 1, và nhiệm vụ chỉ có một: cướp gôn.\nGôn 2, gôn 3, và cả gôn nhà. Với 100 lượt chơi, bạn cướp được bao nhiêu gôn?\n\n■ ĐẤU TRÍ GIỮA RỜI GÔN VÀ NÉM BẮT\n• Giữ nút RỜI GÔN để nhích ra khỏi gôn, thả tay để quay về\n• Rời càng xa thì xuất phát càng lợi, nhưng pitcher cũng ném bắt gôn nhiều hơn\n• Thấy \"NÉM BẮT!\" thì quay về ngay. Không kịp? Hãy trượt đầu về gôn\n• Cẩn thận với pitcher ném giả rồi ném bóng thật thật nhanh\n\n■ TỰ XUẤT PHÁT, PHẦN CÒN LẠI LÀ TỐC ĐỘ VÀ BẢN LĨNH\n• Tự động xuất phát khi pitcher ném bóng. Giữ TĂNG TỐC để chạy hết sức\n• Trượt trước khi tới gôn — nút sáng lên với \"NGAY!\" khi đúng thời điểm\n• Trượt đầu nhanh nhất, nhưng sớm quá thì không với tới, muộn quá thì trượt quá gôn\n• Trượt chân chậm hơn một chút nhưng chắc chắn. Không trượt thì tiết kiệm thể lực\n• Pha bóng sát nút sẽ chiếu chậm. Nín thở chờ trọng tài phán quyết\n\n■ PHÂN BỔ THỂ LỰC\n• Mỗi lần rời gôn và mỗi cú trượt đều tốn thể lực và làm bạn chậm lại\n• Dùng hết sức ở gôn 2 và gôn 3 thì sẽ không còn sức cho gôn nhà\n• Mỗi lượt là một cặp pitcher – catcher mới: tốc độ ném, tần suất ném bắt gôn và sức tay của catcher đều khác nhau\n\n■ KHÔNG KHÍ TRẬN ĐẤU BUỔI TỐI\n• Góc nhìn 3D từ sau lưng người chạy, khán đài kín chỗ và cột đèn sân vận động\n• Kèn trumpet và trống cổ vũ, khán giả reo hò khi bạn xuất phát\n• Pháo hoa và tiếng hò reo sau mỗi lần cướp gôn — và màn pháo hoa lớn khi cướp gôn nhà\n\n■ TÍNH NĂNG\n• Danh hiệu từ Người chạy phong trào đến Huyền thoại đường chạy\n• Tỉ lệ thành công ở gôn 2, gôn 3 và gôn nhà trên màn hình kết quả\n• Chia sẻ kết quả với bạn bè\n• Chơi offline (quảng cáo và chia sẻ cần kết nối mạng)\n• Hỗ trợ 15 ngôn ngữ, bao gồm tiếng Việt\n\nBắt đầu trận đấu! Bạn có thể trở thành Vua Cướp Gôn?",
+      "screenshotCaptions": [
+        "Trượt đầu cướp gôn nhà!",
+        "Trượt đầu vào gôn 2",
+        "Giữ để rời gôn, thả để quay về",
+        "Coi chừng pitcher ném bắt gôn",
+        "Xem tỉ lệ cướp gôn từng gôn",
+        "100 lượt, tối đa 300 lần cướp gôn"
+      ]
+    },
+    "tr-TR": {
+      "title": "Çalma Kralı: Beyzbol Oyunu",
+      "shortDescription": "3D beyzbol oyunu: Yedek koşucu ol; ikinci, üçüncü üssü ve evi çal!",
+      "fullDescription": "Dokuzuncu devre, fark tek sayı. Birinci üse yedek koşucu olarak giriyorsun ve tek bir görevin var: üs çalmak.\nİkinci üs, üçüncü üs ve hatta ev. 100 denemede kaç üs çalabilirsin?\n\n■ AÇILMA VE PICKOFF DÜELLOSU\n• Üsten uzaklaşmak için AÇIL tuşunu basılı tut, geri dönmek için bırak\n• Ne kadar açılırsan çıkışın o kadar iyi olur, ama atıcı üsse daha sık atar\n• \"PICKOFF!\" yazısını görünce geri dön. Çok mu uzaktasın? Balıklama dal\n• Sahte atışın ardından gelen ani atışa dikkat et\n\n■ ATIŞLA BİRLİKTE KOŞ — GERİSİ HIZ VE CESARET\n• Atış yapılınca otomatik koşarsın. Hızlanmak için KOŞ tuşunu basılı tut\n• Üsten önce kay — zamanlama doğru olduğunda tuş \"ŞİMDİ!\" diye parlar\n• Balıklama en hızlısıdır: erken kayarsan yetişemezsin, geç kayarsan üssü geçersin\n• Ayakla kayma biraz yavaştır ama güvenlidir. Hiç kaymazsan enerjini korursun\n• Kıl payı anlar ağır çekimde: hakem kararını nefesini tutarak bekle\n\n■ ENERJİNİ YÖNET\n• Her açılma ve her kayma enerji harcar ve seni yavaşlatır\n• İkinci ve üçüncü üste her şeyini verirsen eve gidecek gücün kalmaz\n• Her denemede yeni bir batarya: atıcının hızı, üsse ne sıklıkla attığı ve tutucunun kol gücü\n\n■ GECE MAÇI ATMOSFERİ\n• Koşucunun arkasından bir sonraki üsse bakan 3D görünüm, dolu tribünler ve ışık kuleleri\n• Trompet ve davullarla tezahürat, koşmaya başladığında tribünler coşar\n• Her çalınan üste havai fişek, evi çaldığında büyük bir şov\n\n■ ÖZELLİKLER\n• Mahalle Koşucusu'ndan Üslerin Efsanesi'ne kadar unvanlar\n• Sonuç ekranında ikinci üs, üçüncü üs ve ev için başarı oranları\n• Sonuçlarını arkadaşlarınla paylaş\n• İnternetsiz oynanır (reklamlar ve paylaşım için bağlantı gerekir)\n• Türkçe dahil 15 dilde oynanabilir\n\nOyun başlasın! Çalma Kralı sen olabilir misin?",
+      "screenshotCaptions": [
+        "Balıklama dal, evi çal!",
+        "İkinci üsse balıklama kayış",
+        "Tut ve açıl, bırak ve birinci üsse dön",
+        "Atıcının pickoff atışına dikkat et",
+        "Her üs için çalma başarı oranın",
+        "Beyzbol oyunu: 100 deneme, 300 çalma"
+      ]
+    },
+    "th": {
+      "title": "ราชาขโมยเบส: เกมเบสบอล",
+      "shortDescription": "ลงสนามเป็นตัววิ่งแทน ขโมยเบส 2 เบส 3 และโฮม! เกมเบสบอล 3D สุดลุ้น",
+      "fullDescription": "อินนิ่งที่ 9 คะแนนห่างกันแค่แต้มเดียว คุณถูกส่งลงสนามเป็นตัววิ่งแทนที่เบส 1 และมีหน้าที่เดียว: ขโมยเบส\nเบส 2 เบส 3 และโฮม เล่น 100 ครั้ง คุณจะขโมยได้กี่เบส?\n\n■ เกมจิตวิทยาระหว่างการลีดกับพิกออฟ\n• กดค้างปุ่มลีดเพื่อขยับออกจากเบส ปล่อยเพื่อกลับ\n• ลีดยิ่งไกล ยิ่งออกตัวได้เปรียบ แต่ก็โดนพิกออฟบ่อยขึ้น\n• เห็นคำว่า \"พิกออฟ!\" ให้รีบกลับเบส ไม่ทัน? พุ่งสไลด์หัวกลับ\n• ระวังพิตเชอร์ที่หลอกขว้างแล้วขว้างลูกจริงอย่างรวดเร็ว\n\n■ ออกวิ่งอัตโนมัติ ที่เหลือคือความเร็วและความกล้า\n• ออกวิ่งเองทันทีที่พิตเชอร์ขว้าง กดค้างปุ่มวิ่งเพื่อวิ่งเต็มสปีด\n• สไลด์ก่อนถึงเบส ปุ่มจะเรืองแสงพร้อมคำว่า \"เลย!\" เมื่อจังหวะพอดี\n• สไลด์หัวเร็วที่สุด แต่ถ้าเร็วไปจะไม่ถึงเบส ช้าไปจะสไลด์เลยเบส\n• สไลด์เท้าช้ากว่านิดหน่อยแต่ปลอดภัย ถ้าไม่สไลด์จะช่วยประหยัดสแตมินา\n• จังหวะเฉียดฉิวจะเป็นภาพสโลว์โมชัน ลุ้นคำตัดสินของกรรมการ\n\n■ บริหารสแตมินา\n• ทุกการลีดและการสไลด์จะใช้สแตมินาและทำให้วิ่งช้าลง\n• ใช้แรงหมดที่เบส 2 และเบส 3 ก็จะไม่เหลือแรงไปขโมยโฮม\n• แต่ละครั้งเจอคู่พิตเชอร์และแคตเชอร์ใหม่: ความเร็วท่าขว้าง ความถี่ในการพิกออฟ และพลังแขนของแคตเชอร์\n\n■ บรรยากาศเกมกลางคืน\n• มุมมอง 3D จากด้านหลังนักวิ่งมองไปยังเบสถัดไป อัฒจันทร์เต็มและเสาไฟสนาม\n• เสียงทรัมเป็ตและกลองเชียร์ ผู้ชมส่งเสียงฮือฮาเมื่อคุณออกวิ่ง\n• พลุและเสียงเชียร์ทุกครั้งที่ขโมยเบสสำเร็จ และพลุชุดใหญ่เมื่อขโมยโฮม\n\n■ ฟีเจอร์\n• ฉายาตั้งแต่ ตัววิ่งมือสมัครเล่น ไปจนถึง ตำนานแห่งเส้นทางเบส\n• แสดงอัตราสำเร็จของเบส 2 เบส 3 และโฮมในหน้าผลลัพธ์\n• แชร์ผลงานให้เพื่อน\n• เล่นออฟไลน์ได้ (โฆษณาและการแชร์ต้องใช้อินเทอร์เน็ต)\n• รองรับ 15 ภาษา รวมถึงภาษาไทย\n\nเพลย์บอล! คุณจะเป็นราชาขโมยเบสได้ไหม?",
+      "screenshotCaptions": [
+        "สไลด์หัวขโมยโฮม!",
+        "สไลด์หัวเข้าเบส 2",
+        "กดค้างเพื่อลีด ปล่อยเพื่อกลับเบส",
+        "ระวังพิตเชอร์พิกออฟ",
+        "ดูอัตราขโมยเบสสำเร็จแต่ละเบส",
+        "เล่น 100 ครั้ง ขโมยได้ถึง 300 เบส"
+      ]
+    },
+    "ar": {
+      "title": "ملك سرقة القواعد: بيسبول",
+      "shortDescription": "عدّاء بديل على القاعدة الأولى: اسرق الثانية والثالثة والرئيسية! لعبة بيسبول 3D",
+      "fullDescription": "الشوط التاسع والفارق نقطة واحدة. تدخل الملعب عدّاءً بديلًا على القاعدة الأولى، ولك مهمة واحدة: السرقة.\nالثانية، ثم الثالثة، وحتى القاعدة الرئيسية. لديك 100 محاولة، فكم قاعدة تستطيع أن تسرق؟\n\n■ مواجهة الابتعاد والرمية المباغتة\n• اضغط مطولًا على زر \"ابتعد\" لتبتعد عن القاعدة، وأفلته للعودة\n• كلما ابتعدت أكثر كانت انطلاقتك أفضل، لكن الرامي سيرمي نحو القاعدة أكثر\n• عندما ترى \"رمية مباغتة!\" عد فورًا. متأخر؟ ارتمِ عائدًا بالرأس\n• احذر الرامي الذي يتظاهر بالرمي ثم يرمي الكرة بسرعة\n\n■ انطلاق تلقائي، والباقي سرعة وجرأة\n• تنطلق تلقائيًا مع الرمية. اضغط مطولًا على \"اركض\" للعدو بأقصى سرعة\n• انزلق قبل القاعدة — يتوهج الزر مع \"الآن!\" في التوقيت الصحيح\n• الانزلاق بالرأس هو الأسرع، لكن إن بكّرت لن تصل، وإن تأخرت تجاوزت القاعدة\n• الانزلاق بالقدمين أبطأ قليلًا لكنه آمن. وإن لم تنزلق وفّرت لياقتك\n• اللقطات المتقاربة تُعرض بالحركة البطيئة. احبس أنفاسك بانتظار قرار الحكم\n\n■ أدِر لياقتك\n• كل ابتعاد وكل انزلاق يستهلك اللياقة ويبطئك\n• إن استنفدتها في الثانية والثالثة فلن يبقى لديك شيء للرئيسية\n• في كل محاولة ثنائي جديد: سرعة الرامي، وعدد رمياته نحو القاعدة، وقوة ذراع الماسك\n\n■ أجواء مباراة ليلية\n• منظور ثلاثي الأبعاد من خلف العدّاء نحو القاعدة التالية، مع مدرجات ممتلئة وأبراج إضاءة\n• تشجيع بالأبواق والطبول، وهتاف الجمهور لحظة انطلاقك\n• ألعاب نارية وهتاف مع كل سرقة، وعرض كبير عند سرقة القاعدة الرئيسية\n\n■ المزايا\n• ألقاب من \"عدّاء الحارة\" إلى \"أسطورة المسارات\"\n• نسب النجاح في الثانية والثالثة والرئيسية على شاشة النتائج\n• شارك نتائجك مع أصدقائك\n• اللعب دون اتصال (الإعلانات والمشاركة تحتاج إلى اتصال)\n• متوفرة بـ 15 لغة منها العربية\n\nلنبدأ المباراة! هل يمكنك أن تصبح ملك سرقة القواعد؟",
+      "screenshotCaptions": [
+        "اسرق الرئيسية بالرأس!",
+        "انزلاق بالرأس إلى القاعدة الثانية",
+        "اضغط للابتعاد وأفلت للعودة",
+        "احذر رمية الرامي المباغتة",
+        "نسب نجاح السرقة لكل قاعدة",
+        "لعبة بيسبول: 100 محاولة و300 سرقة"
+      ]
+    }
+  }
+}

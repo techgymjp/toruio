@@ -8,7 +8,7 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
 for (const item of [
   'index.html', 'style.css', 'manifest.json', 'icon.svg',
-  'game.js', 'scene3d.js', 'sound.js', 'ads.js', 'i18n.js', 'vendor',
+  'game.js', 'scene3d.js', 'sound.js', 'ads.js', 'i18n.js', 'lang', 'vendor',
 ]) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
@@ -29,8 +29,10 @@ if (process.env.APP_BUILD === '1') {
   };
   strip('index.html', /[ \t]*<!-- web-only[\s\S]*?<!-- \/web-only -->\n?/g);
   strip('game.js', /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g);
-  strip('i18n.js', /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g);
-  for (const rel of ['index.html', 'game.js', 'i18n.js']) {
+  // 言語ごとの文言ファイル(lang/*.js)にも、Web 版だけの文言(アプリへのリンク)がある
+  const langFiles = fs.readdirSync(path.join(out, 'lang')).filter((f) => f.endsWith('.js')).map((f) => `lang/${f}`);
+  for (const rel of langFiles) strip(rel, /[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g);
+  for (const rel of ['index.html', 'game.js', 'i18n.js', ...langFiles]) {
     const text = fs.readFileSync(path.join(out, rel), 'utf8');
     if (/play\.google\.com|apps\.apple\.com|web-only|storeLink|window\.Toruio/.test(text)) {
       console.error(`${rel} に Web 版だけの部分が残っています`);

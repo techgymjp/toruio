@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 端末の言語に合わせたアプリ名(Google Play の登録名に合わせる) -->
+    <string name="app_name">ราชาขโมยเบส</string>
+    <string name="title_activity_main">ราชาขโมยเบส</string>
+</resources>

@@ -74,7 +74,7 @@ Vercel では `vercel.json` の指定で `npm run build` が `www/` を作り、
 - スライディングで土けむりが上がる。判定がきわどくなるとスローモーション、塁審の「セーフ」「アウト」のジェスチャー
 - 盗塁成功で花火と大歓声(ホームスチールは特大)。10 連続盗塁ごとにエアホーン
 - 音はすべて Web Audio API で合成(球場のざわめき、トランペット応援、どよめき、スライディング・送球・ミットの音)
-- 日本語・英語に対応(端末の言語で自動選択、タイトル画面で切り替え)
+- 15 言語に対応(日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・繁体字中国語・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語)。端末の言語で自動選択し、タイトル画面の言語メニューで切り替え。アラビア語は右から左に表示
 - 結果画面・シェア文・成績画像に二盗・三盗・ホームスチールそれぞれの成功率を表示(牽制死もその塁の失敗に数える)
 - ベスト記録はブラウザに保存。結果画面からシェア(対応スマホは成績画像つき。X・LINE・コピー)。
   シェアには紹介記事 https://techgym.jp/column/claude-code-game-toruio/ が付きます
@@ -97,7 +97,8 @@ Vercel では `vercel.json` の指定で `npm run build` が `www/` を作り、
 - `game.js` — ゲームの進行・ランナー・投手・野手・判定・操作・表示
 - `scene3d.js` — 3D 描画(球場・観客席・照明・花火はセンターフライと同じ作り)
 - `sound.js` — 効果音と応援(Web Audio API)
-- `i18n.js` — 日本語・英語の文言
+- `i18n.js` — 言語の選択と切り替え
+- `lang/<言語>.js` — 言語ごとの文言(キーは `lang/ja.js` と同じ)
 - `ads.js` — Google AdMob 広告(Android アプリのときだけ動く)。`ads-config.js` / `build-info.js` は Web 版用の既定値で、アプリのビルド時に生成し直す
 - `scripts/build-web.js` — アプリに同梱するファイルを `www/` にコピーする
 - `android/` — Android アプリ(Capacitor)。`assets/` はアイコンと起動画面の元画像
@@ -141,7 +142,7 @@ Vercel では `vercel.json` の指定で `npm run build` が `www/` を作り、
 手元で試すとき: `npm install` → `npm run android:sync` → `npm run android:open`(Android Studio が必要)。
 アイコンと起動画面は `assets/` の元画像から `npx @capacitor/assets generate --android` で生成しています。
 
-Google Play の掲載情報(日本語・英語の紹介文、アイコン、フィーチャーグラフィック、スクリーンショット)の下書きは `docs/store/` にあります(`docs/store/listing.md`)。
+Google Play の掲載情報(日本語・英語の紹介文、アイコン、フィーチャーグラフィック、スクリーンショット)の下書きは `docs/store/` にあります(`docs/store/listing.md`)。15 言語分の掲載文の案は `docs/store/listings/listings.json`、ストア画像は `docs/store/play/<locale>/`(スクリーンショット 6 枚とフィーチャーグラフィック)。画像は `scripts/play-images/capture.js`(各言語のゲーム画面を撮影)と `scripts/play-images/render.js`(見出しの帯とフィーチャーグラフィック)で作り直せます。
 まとめてダウンロードするときは、Release「store-assets」の zip を使います(`docs/store/` を変えると自動で作り直す)。
 - App Store 用: https://github.com/techgymjp/toruio/releases/download/store-assets/toruio-appstore.zip
 - Google Play 用: https://github.com/techgymjp/toruio/releases/download/store-assets/toruio-googleplay.zip
