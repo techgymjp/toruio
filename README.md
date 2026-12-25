@@ -8,7 +8,8 @@
 
 `index.html` をブラウザで開くだけで遊べます(Web 版はビルド不要)。Android・iOS アプリ版もあります(下記)。
 3D描画に同梱の three.js(`vendor/three.min.js`, MIT License)を使っています。
-Vercel では `vercel.json` の指定で `npm run build` が `www/` を作り、それを公開します。
+Web 版は GitHub Pages で公開しています: https://techgymjp.github.io/toruio/ (`.github/workflows/pages.yml` が `www/` を作って公開)。
+以前の Vercel の公開(`vercel.json`)も、Google Play・AdMob に登録した URL のために残しています。
 
 ## 操作
 

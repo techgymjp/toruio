@@ -92,11 +92,11 @@
   'share.msg.links': 'X・LINE・コピーからシェアしてください',
   'share.copied': '結果をコピーしました!SNSに貼り付けてください',
   'share.copyFail': 'コピーできませんでした。X・LINEボタンを使ってください',
-  'share.text': '🏃目指せ盗塁王で{t}チャレンジ{n}盗塁!\n成功率 二盗{a}・三盗{b}・本盗{c}\nホームスチール{h}回・最大{k}連続 称号:{r}\n#目指せ盗塁王 #ClaudeCode',
+  'share.text': '🏃目指せ盗塁王で{t}チャレンジ{n}盗塁!\n成功率 二盗{a}・三盗{b}・本盗{c}\nホームスチール{h}回・最大{k}連続 称号:{r}\n#目指せ盗塁王 #ClaudeCode #techgym',
   'card.head': '目指せ盗塁王',
   'card.steals': '{n} 盗塁',
   'card.rank': '称号:{r}',
   'card.s2': '二盗', 'card.s3': '三盗', 'card.home': 'ホームスチール',
   'card.line2': '最大{k}連続盗塁 ・ {t}チャレンジ',
-  'card.tags': '#目指せ盗塁王  #ClaudeCode',
+  'card.tags': '#目指せ盗塁王  #ClaudeCode #techgym',
 };

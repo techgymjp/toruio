@@ -92,11 +92,11 @@
   'share.msg.links': 'شارك عبر X أو LINE أو بالنسخ',
   'share.copied': 'تم النسخ! الصقه في وسائل التواصل',
   'share.copyFail': 'تعذّر النسخ. استخدم زر X أو LINE',
-  'share.text': '🏃سرقت {n} قاعدة في {t} محاولة في ملك سرقة القواعد!\nالنجاح: الثانية {a}، الثالثة {b}، الرئيسية {c}\nسرقات الرئيسية: {h}، أطول سلسلة {k}. اللقب: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃سرقت {n} قاعدة في {t} محاولة في ملك سرقة القواعد!\nالنجاح: الثانية {a}، الثالثة {b}، الرئيسية {c}\nسرقات الرئيسية: {h}، أطول سلسلة {k}. اللقب: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'ملك سرقة القواعد',
   'card.steals': '{n} سرقة',
   'card.rank': 'اللقب: {r}',
   'card.s2': 'سرقة الثانية', 'card.s3': 'سرقة الثالثة', 'card.home': 'سرقة الرئيسية',
   'card.line2': 'أطول سلسلة {k} ・ {t} محاولة',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

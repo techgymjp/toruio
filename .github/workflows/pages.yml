@@ -1,0 +1,38 @@
+# Web 版を GitHub Pages で公開する(https://techgymjp.github.io/toruio/)
+# 既定ブランチに push すると、scripts/build-web.js で www/ を作って公開する。
+# Vercel のプロジェクトは残す(Google Play・AdMob に登録した URL が Vercel を指しているため)
+name: GitHub Pages
+
+on:
+  push:
+    branches: [claude/focused-tesla-9w86kp]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Web 版のファイルを www/ に作る
+        run: node scripts/build-web.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+      - id: deployment
+        uses: actions/deploy-pages@v4

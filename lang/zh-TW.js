@@ -92,11 +92,11 @@
   'share.msg.links': '請透過 X、LINE 或複製來分享',
   'share.copied': '已複製!請貼到社群網站',
   'share.copyFail': '無法複製。請使用 X 或 LINE 按鈕',
-  'share.text': '🏃我在盜壘王挑戰{t}次,盜壘{n}次!\n成功率 二壘{a}・三壘{b}・本壘{c}\n盜本壘{h}次・最多{k}連續 稱號:{r}\n#盜壘王 #ClaudeCode',
+  'share.text': '🏃我在盜壘王挑戰{t}次,盜壘{n}次!\n成功率 二壘{a}・三壘{b}・本壘{c}\n盜本壘{h}次・最多{k}連續 稱號:{r}\n#盜壘王 #ClaudeCode #techgym',
   'card.head': '盜壘王',
   'card.steals': '{n}次盜壘',
   'card.rank': '稱號:{r}',
   'card.s2': '盜二壘', 'card.s3': '盜三壘', 'card.home': '盜本壘',
   'card.line2': '最多{k}連續盜壘 ・ {t}次挑戰',
-  'card.tags': '#盜壘王  #ClaudeCode',
+  'card.tags': '#盜壘王  #ClaudeCode #techgym',
 };

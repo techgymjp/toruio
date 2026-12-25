@@ -1295,8 +1295,8 @@
   // ---------- シェア(結果画面) ----------
   const $id = (id) => document.getElementById(id);
   const shareEl = $id('share');
-  // シェアに付ける紹介記事
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-toruio/';
+  // シェアに付ける URL(GitHub Pages で公開している Web 版)
+  const SHARE_URL = 'https://techgymjp.github.io/toruio/';
   const shareUrl = () => SHARE_URL;
 
   // 塁ごとの成功率(挑戦していなければ -)

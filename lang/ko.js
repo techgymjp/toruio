@@ -92,11 +92,11 @@
   'share.msg.links': 'X·LINE·복사로 공유하세요',
   'share.copied': '복사했습니다! SNS에 붙여 넣으세요',
   'share.copyFail': '복사하지 못했습니다. X·LINE 버튼을 이용하세요',
-  'share.text': '🏃도루왕에서 {t}번 도전에 {n}도루!\n성공률 2루 {a}·3루 {b}·홈 {c}\n홈스틸 {h}회·최다 {k}연속 칭호: {r}\n#도루왕 #ClaudeCode',
+  'share.text': '🏃도루왕에서 {t}번 도전에 {n}도루!\n성공률 2루 {a}·3루 {b}·홈 {c}\n홈스틸 {h}회·최다 {k}연속 칭호: {r}\n#도루왕 #ClaudeCode #techgym',
   'card.head': '도루왕',
   'card.steals': '{n}도루',
   'card.rank': '칭호: {r}',
   'card.s2': '2루 도루', 'card.s3': '3루 도루', 'card.home': '홈스틸',
   'card.line2': '최다 {k}연속 도루 ・ {t}번 도전',
-  'card.tags': '#도루왕  #ClaudeCode',
+  'card.tags': '#도루왕  #ClaudeCode #techgym',
 };

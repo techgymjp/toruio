@@ -92,11 +92,11 @@
   'share.msg.links': 'Über X, LINE oder Kopie',
   'share.copied': 'Kopiert! In Social Media einfügen',
   'share.copyFail': 'Kopieren fehlgeschlagen. Nutze X oder LINE',
-  'share.text': '🏃In Steal King habe ich in {t} Läufen {n} Bases gestohlen!\nQuote: 2. {a}, 3. {b}, Home {c}\nHome-Steals: {h}, beste Serie {k}. Rang: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃In Steal King habe ich in {t} Läufen {n} Bases gestohlen!\nQuote: 2. {a}, 3. {b}, Home {c}\nHome-Steals: {h}, beste Serie {k}. Rang: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'STEAL KING',
   'card.steals': '{n} Steals',
   'card.rank': 'Rang: {r}',
   'card.s2': 'Steal 2.', 'card.s3': 'Steal 3.', 'card.home': 'Steal Home',
   'card.line2': 'Beste Serie {k} ・ {t} Läufe',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

@@ -92,11 +92,11 @@
   'share.msg.links': 'แชร์ผ่าน X, LINE หรือคัดลอก',
   'share.copied': 'คัดลอกแล้ว! วางลงโซเชียลได้เลย',
   'share.copyFail': 'คัดลอกไม่ได้ กรุณาใช้ปุ่ม X หรือ LINE',
-  'share.text': '🏃ฉันขโมยได้ {n} เบสจาก {t} ครั้งในราชาขโมยเบส!\nอัตราสำเร็จ: เบส 2 {a}, เบส 3 {b}, โฮม {c}\nขโมยโฮม {h} ครั้ง ติดกันสูงสุด {k} ฉายา: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃ฉันขโมยได้ {n} เบสจาก {t} ครั้งในราชาขโมยเบส!\nอัตราสำเร็จ: เบส 2 {a}, เบส 3 {b}, โฮม {c}\nขโมยโฮม {h} ครั้ง ติดกันสูงสุด {k} ฉายา: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'ราชาขโมยเบส',
   'card.steals': '{n} เบส',
   'card.rank': 'ฉายา: {r}',
   'card.s2': 'ขโมยเบส 2', 'card.s3': 'ขโมยเบส 3', 'card.home': 'ขโมยโฮม',
   'card.line2': 'ติดกันสูงสุด {k} ・ {t} ครั้ง',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

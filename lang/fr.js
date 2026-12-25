@@ -92,11 +92,11 @@
   'share.msg.links': 'Via X, LINE ou copie',
   'share.copied': 'Copié ! Collez-le sur vos réseaux',
   'share.copyFail': 'Copie impossible. Utilisez X ou LINE',
-  'share.text': '🏃J\'ai volé {n} buts en {t} essais dans Steal King !\nRéussite : 2e {a}, 3e {b}, marbre {c}\nVols du marbre : {h}, série max {k}. Rang : {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃J\'ai volé {n} buts en {t} essais dans Steal King !\nRéussite : 2e {a}, 3e {b}, marbre {c}\nVols du marbre : {h}, série max {k}. Rang : {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'STEAL KING',
   'card.steals': '{n} vols',
   'card.rank': 'Rang : {r}',
   'card.s2': 'Vol du 2e', 'card.s3': 'Vol du 3e', 'card.home': 'Vol marbre',
   'card.line2': 'Série max {k} ・ {t} essais',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

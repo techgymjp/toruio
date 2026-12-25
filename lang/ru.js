@@ -92,11 +92,11 @@
   'share.msg.links': 'Через X, LINE или копию',
   'share.copied': 'Скопировано! Вставьте в соцсеть',
   'share.copyFail': 'Не скопировалось. Используйте X или LINE',
-  'share.text': '🏃Король краж баз — украдено баз: {n}, попыток: {t}!\nУспех: 2-я {a}, 3-я {b}, дом {c}\nКраж дома: {h}, лучшая серия: {k}. Ранг: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃Король краж баз — украдено баз: {n}, попыток: {t}!\nУспех: 2-я {a}, 3-я {b}, дом {c}\nКраж дома: {h}, лучшая серия: {k}. Ранг: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'КОРОЛЬ КРАЖ БАЗ',
   'card.steals': 'Кражи: {n}',
   'card.rank': 'Ранг: {r}',
   'card.s2': 'Кража 2-й', 'card.s3': 'Кража 3-й', 'card.home': 'Кража дома',
   'card.line2': 'Серия {k} ・ попыток: {t}',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

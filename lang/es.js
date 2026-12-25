@@ -92,11 +92,11 @@
   'share.msg.links': 'Comparte por X, LINE o copia',
   'share.copied': '¡Copiado! Pégalo en tus redes',
   'share.copyFail': 'No se pudo copiar. Usa X o LINE',
-  'share.text': '🏃¡Robé {n} bases en {t} intentos en Steal King!\nÉxito: 2ª {a}, 3ª {b}, home {c}\nRobos de home: {h}, racha máx {k}. Rango: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃¡Robé {n} bases en {t} intentos en Steal King!\nÉxito: 2ª {a}, 3ª {b}, home {c}\nRobos de home: {h}, racha máx {k}. Rango: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'STEAL KING',
   'card.steals': '{n} robos',
   'card.rank': 'Rango: {r}',
   'card.s2': 'Robo 2ª', 'card.s3': 'Robo 3ª', 'card.home': 'Robo home',
   'card.line2': 'Racha máx {k} ・ {t} intentos',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

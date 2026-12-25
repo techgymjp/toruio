@@ -92,11 +92,11 @@
   'share.msg.links': 'Via X, LINE atau salin',
   'share.copied': 'Tersalin! Tempel di media sosial',
   'share.copyFail': 'Gagal menyalin. Pakai tombol X atau LINE',
-  'share.text': '🏃Aku mencuri {n} base dalam {t} percobaan di Steal King!\nSukses: base 2 {a}, base 3 {b}, home {c}\nCuri home: {h}, runtun terbaik {k}. Gelar: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃Aku mencuri {n} base dalam {t} percobaan di Steal King!\nSukses: base 2 {a}, base 3 {b}, home {c}\nCuri home: {h}, runtun terbaik {k}. Gelar: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'STEAL KING',
   'card.steals': '{n} curian',
   'card.rank': 'Gelar: {r}',
   'card.s2': 'Curi base 2', 'card.s3': 'Curi base 3', 'card.home': 'Curi home',
   'card.line2': 'Runtun {k} ・ {t} percobaan',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

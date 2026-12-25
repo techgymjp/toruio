@@ -92,11 +92,11 @@
   'share.msg.links': 'X, LINE veya kopyala',
   'share.copied': 'Kopyalandı! Sosyal medyaya yapıştır',
   'share.copyFail': 'Kopyalanamadı. X veya LINE tuşunu kullan',
-  'share.text': '🏃Çalma Kralı\'nda {t} denemede {n} üs çaldım!\nBaşarı: 2. üs {a}, 3. üs {b}, ev {c}\nEv çalma: {h}, en iyi seri {k}. Unvan: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃Çalma Kralı\'nda {t} denemede {n} üs çaldım!\nBaşarı: 2. üs {a}, 3. üs {b}, ev {c}\nEv çalma: {h}, en iyi seri {k}. Unvan: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'ÇALMA KRALI',
   'card.steals': '{n} çalma',
   'card.rank': 'Unvan: {r}',
   'card.s2': '2. üs çalma', 'card.s3': '3. üs çalma', 'card.home': 'Ev çalma',
   'card.line2': 'En iyi seri {k} ・ {t} deneme',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };

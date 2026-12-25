@@ -92,11 +92,11 @@
   'share.msg.links': 'Chia sẻ qua X, LINE hoặc sao chép',
   'share.copied': 'Đã sao chép! Hãy dán lên mạng xã hội',
   'share.copyFail': 'Không sao chép được. Hãy dùng nút X hoặc LINE',
-  'share.text': '🏃Tôi đã cướp {n} gôn sau {t} lượt trong Vua Cướp Gôn!\nTỉ lệ: gôn 2 {a}, gôn 3 {b}, nhà {c}\nCướp gôn nhà: {h}, chuỗi dài nhất {k}. Danh hiệu: {r}\n#StealKing #ClaudeCode',
+  'share.text': '🏃Tôi đã cướp {n} gôn sau {t} lượt trong Vua Cướp Gôn!\nTỉ lệ: gôn 2 {a}, gôn 3 {b}, nhà {c}\nCướp gôn nhà: {h}, chuỗi dài nhất {k}. Danh hiệu: {r}\n#StealKing #ClaudeCode #techgym',
   'card.head': 'VUA CƯỚP GÔN',
   'card.steals': '{n} lần cướp gôn',
   'card.rank': 'Danh hiệu: {r}',
   'card.s2': 'Gôn 2', 'card.s3': 'Gôn 3', 'card.home': 'Gôn nhà',
   'card.line2': 'Chuỗi {k} ・ {t} lượt',
-  'card.tags': '#StealKing  #ClaudeCode',
+  'card.tags': '#StealKing  #ClaudeCode #techgym',
 };
